@@ -1,5 +1,5 @@
 ## Modules
-- https://www.drupal.org/project/default_content
+- [Default Content](https://www.drupal.org/project/default_content)
 
 ### Generate content
 - [Devel / Generate](https://www.drupal.org/project/devel)
