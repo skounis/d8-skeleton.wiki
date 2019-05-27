@@ -15,3 +15,10 @@ Populate the installation with **Sample content**.
 
 ## Prepare sample content 
 Use a populated Drupal site and export the `UUID`s for `node`, `files`, `comments` with PHPMyAdmin. Create the [`.info.yml` file](https://github.com/skounis/d8-skeleton/blob/work/default-content/web/modules/custom/sample_content/sample_content.info.yml) of the module 
+
+Export the content 
+```
+drush default-content:export-module MYMODULE
+```
+
+Where `MYMODULE` is the module where the `UUID`s are collected
