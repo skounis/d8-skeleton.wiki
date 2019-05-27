@@ -1,3 +1,4 @@
+1. Checkout the `work/default-content` branch
 ## Modules
 - [Default Content](https://www.drupal.org/project/default_content)
 
